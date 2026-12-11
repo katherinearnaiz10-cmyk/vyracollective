@@ -279,3 +279,39 @@
 @media(max-width:520px){
   .team-grid.staff-grid>.team-card{flex-basis:155px!important;width:155px!important}
 }
+
+
+/* Mobile leadership layout: Katherine centered above Evan and Dennis.
+   Each leadership card and portrait uses the same dimensions. Desktop is unchanged. */
+@media (max-width:700px){
+  .leadership-grid{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:12px!important;
+    align-items:stretch!important;
+  }
+  .leadership-grid>.team-card{
+    width:100%!important;
+    min-width:0!important;
+    height:100%!important;
+    box-sizing:border-box!important;
+  }
+  .leadership-grid>.team-card:first-child{
+    grid-column:1 / -1!important;
+    width:calc(50% - 6px)!important;
+    justify-self:center!important;
+  }
+  .leadership-grid>.ashraf-flip-card{grid-column:1!important;grid-row:2!important}
+  .leadership-grid>.dennis-flip-card{grid-column:2!important;grid-row:2!important}
+  .leadership-grid .team-photo{
+    width:100%!important;
+    height:auto!important;
+    aspect-ratio:1/1!important;
+    overflow:hidden!important;
+  }
+  .leadership-grid .team-photo img{
+    width:100%!important;
+    height:100%!important;
+    object-fit:cover!important;
+  }
+}
