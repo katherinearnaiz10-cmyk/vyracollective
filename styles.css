@@ -254,3 +254,8 @@ body{background:radial-gradient(circle at 12% 12%,rgba(7,23,93,.08),transparent 
 .logo-wall.creative-logos > div img{
   object-fit:contain!important;
 }
+
+
+/* Staff team: keep all members on one horizontal row */
+.team-grid.staff-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;align-items:stretch}
+.team-grid.staff-grid>.team-card{min-width:0}
