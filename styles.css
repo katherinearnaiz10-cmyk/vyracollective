@@ -259,3 +259,6 @@ body{background:radial-gradient(circle at 12% 12%,rgba(7,23,93,.08),transparent 
 /* Staff team: keep all members on one horizontal row */
 .team-grid.staff-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;align-items:stretch}
 .team-grid.staff-grid>.team-card{min-width:0}
+
+/* Katherine and Dennis: slightly smaller portraits than leadership cards, while remaining larger than staff portraits */
+.leadership-grid>.founder-flip-card:not(.ashraf-flip-card) .team-photo{width:92%;margin-left:auto;margin-right:auto}
