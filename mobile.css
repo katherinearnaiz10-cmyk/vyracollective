@@ -269,3 +269,13 @@
     object-fit:contain!important;
   }
 }
+
+
+/* Staff team: single swipeable row on smaller screens */
+@media(max-width:900px){
+  .team-grid.staff-grid{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;gap:12px!important;padding:0 0 12px!important;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+  .team-grid.staff-grid>.team-card{flex:0 0 180px!important;width:180px!important;scroll-snap-align:start}
+}
+@media(max-width:520px){
+  .team-grid.staff-grid>.team-card{flex-basis:155px!important;width:155px!important}
+}
